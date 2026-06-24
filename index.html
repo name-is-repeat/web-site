@@ -1,0 +1,58 @@
+﻿<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="Generator" content="EditPlus®">
+  <meta name="Author" content="">
+  <meta name="Keywords" content="">
+  <meta name="Description" content="爱心飘落特效">
+  <title>爱心飘落</title>
+  <style>
+  html{
+    height:100%;
+  }
+      body{
+	     overflow:hidden;
+	     margin:0px;
+		 background:url("images/0.jpg") no-repeat center/cover;
+	  }
+  /**.snowfall-flakes{
+     position:relative;
+     width:200px;
+	 height:200px;
+	 background-color:pink;
+	 margin:50px auto 50px auto;
+  }**/
+  .snowfall-flakes:before{
+     content:"";
+	 position:absolute;
+	 left:0px;
+	 right:0px;
+     width:10px;
+	 height:16px;
+	 background-color:red;
+	 border-radius:5px 5px 0px 0px;
+	 transform:rotate(-45deg);
+  }
+  .snowfall-flakes:after{
+     content:"";
+	 position:absolute;
+	 left:0px;
+	 right:0px;
+     width:10px;
+	 height:16px;
+	 background-color:red;
+	 border-radius:5px 5px 0px 0px;
+	 transform:translateX(4.3px) rotate(45deg);
+  }
+  </style>
+ </head>
+ <body>
+        <div class="box"></div>
+		<script src="js/jquery-1.2.6.min.js"></script>
+		<script src="js/snowfall.jquery.js"></script>
+		<script>
+		  $(document).snowfall({flakeCount:100/*设置爱心数量*/,maxSpeed:10});
+		</script>
+ </body>
+</html>
